@@ -1,0 +1,52 @@
+{
+  "model": {
+    "H_scale_m": 8000.0,
+    "lambda0_nm": 550.0,
+    "tau_R0_at_550": 0.1,
+    "h_cutoff_m": 4000.0,
+    "solar_blackbody_K": 5778.0,
+    "noise_sigma": 0.012,
+    "noise_seed": 20261128
+  },
+  "altitudes": [
+    {
+      "altitude_m": 0,
+      "xy_clean": [
+        0.24816,
+        0.256948
+      ],
+      "xy_measured": [
+        0.247651,
+        0.255706
+      ]
+    },
+    {
+      "altitude_m": 2000,
+      "xy_clean": [
+        0.244779,
+        0.251493
+      ],
+      "xy_measured": [
+        0.244276,
+        0.250276
+      ]
+    },
+    {
+      "altitude_m": 4000,
+      "xy_clean": [
+        0.241933,
+        0.246858
+      ],
+      "xy_measured": [
+        0.241436,
+        0.245664
+      ]
+    }
+  ],
+  "blue_red_ratio_measured": {
+    "0": 3.339623,
+    "2000": 3.549712,
+    "4000": 3.740493
+  },
+  "Q_obs_4000_over_0": 1.120034
+}

@@ -1,0 +1,71 @@
+{
+  "Q_obs": 1.120034,
+  "Q_pure_rayleigh_no_correction": 1.072964,
+  "fitted_h_cutoff_m": 4013.2,
+  "fitted_slope_per_m": 0.00024918,
+  "xy_threshold": 0.01,
+  "worst_delta_xy": 0.001343,
+  "all_pass": true,
+  "extremum_analysis": [
+    {
+      "wavelength_nm": 450.0,
+      "tau0_sea_level": 0.3698,
+      "h_star_m": -7957.9,
+      "interior_max_physical": false
+    },
+    {
+      "wavelength_nm": 550.0,
+      "tau0_sea_level": 0.22,
+      "h_star_m": -12113.0,
+      "interior_max_physical": false
+    },
+    {
+      "wavelength_nm": 650.0,
+      "tau0_sea_level": 0.1528,
+      "h_star_m": -15029.0,
+      "interior_max_physical": false
+    }
+  ],
+  "tau0_required_for_hstar_4000m": 1.6487,
+  "residuals": [
+    {
+      "altitude_m": 0,
+      "xy_measured": [
+        0.247651,
+        0.255706
+      ],
+      "xy_predicted": [
+        0.24816,
+        0.256948
+      ],
+      "delta_xy": 0.001343,
+      "pass": true
+    },
+    {
+      "altitude_m": 2000,
+      "xy_measured": [
+        0.244276,
+        0.250276
+      ],
+      "xy_predicted": [
+        0.244783,
+        0.251499
+      ],
+      "delta_xy": 0.001323,
+      "pass": true
+    },
+    {
+      "altitude_m": 4000,
+      "xy_measured": [
+        0.241436,
+        0.245664
+      ],
+      "xy_predicted": [
+        0.241941,
+        0.246869
+      ],
+      "delta_xy": 0.001307,
+      "pass": true
+    }
+  ]
+}
