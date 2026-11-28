@@ -1,0 +1,137 @@
+{
+  "checks": {
+    "mie_qsca_x1_m133": 0.0939240012162426,
+    "mie_qsca_match_ref_0.0939": true,
+    "rayleigh_limit_loglog_slope": 3.999466055303048,
+    "rayleigh_limit_slope_near_4": true
+  },
+  "size_bins": [
+    {
+      "name": "small",
+      "radius_nm": 20.0,
+      "diameter_nm": 40.0,
+      "x_at_450nm": 0.2792526803190927,
+      "x_at_650nm": 0.1933287786824488,
+      "Csca_450_nm2": 0.7509695081065709,
+      "Csca_650_nm2": 0.17322095289438807,
+      "blue_red_ratio_Csca450_over_650": 4.335327196614795,
+      "rayleigh_lambda4_ratio": 4.353147386069196,
+      "chromaticity_xy": [
+        0.24303476331520782,
+        0.23485394034112006
+      ],
+      "Lab": [
+        100.0,
+        8.171820080641101,
+        -59.68712364435071
+      ],
+      "srgb": [
+        0.5880519440616764,
+        0.8005421837276506,
+        0.9999999999999999
+      ],
+      "hex": "#96ccff",
+      "deltaE76_vs_white": 60.24393224521764,
+      "deltaE00_vs_white": 25.58758487524001,
+      "passes_eye_gate_dE00_ge_5": true
+    },
+    {
+      "name": "medium",
+      "radius_nm": 40.0,
+      "diameter_nm": 80.0,
+      "x_at_450nm": 0.5585053606381855,
+      "x_at_650nm": 0.3866575573648976,
+      "Csca_450_nm2": 46.68272336147793,
+      "Csca_650_nm2": 10.953936489272513,
+      "blue_red_ratio_Csca450_over_650": 4.261730329292633,
+      "rayleigh_lambda4_ratio": 4.353147386069196,
+      "chromaticity_xy": [
+        0.24395678050083894,
+        0.2363481844412809
+      ],
+      "Lab": [
+        100.0,
+        7.674270483481238,
+        -58.748318692521416
+      ],
+      "srgb": [
+        0.5898175746147271,
+        0.8011671988709671,
+        0.9999999999999999
+      ],
+      "hex": "#96ccff",
+      "deltaE76_vs_white": 59.24744194183988,
+      "deltaE00_vs_white": 25.406370442481638,
+      "passes_eye_gate_dE00_ge_5": true
+    },
+    {
+      "name": "large",
+      "radius_nm": 70.0,
+      "diameter_nm": 140.0,
+      "x_at_450nm": 0.9773843811168245,
+      "x_at_650nm": 0.6766507253885709,
+      "Csca_450_nm2": 1176.7590066349119,
+      "Csca_650_nm2": 300.985388732036,
+      "blue_red_ratio_Csca450_over_650": 3.909688146631489,
+      "rayleigh_lambda4_ratio": 4.353147386069196,
+      "chromaticity_xy": [
+        0.24874451194117597,
+        0.24418283071876468
+      ],
+      "Lab": [
+        100.0,
+        5.116642322885445,
+        -53.91022280388951
+      ],
+      "srgb": [
+        0.5982705821567148,
+        0.8043772145755314,
+        0.9999999999999999
+      ],
+      "hex": "#99cdff",
+      "deltaE76_vs_white": 54.15248979894965,
+      "deltaE00_vs_white": 24.420701405905557,
+      "passes_eye_gate_dE00_ge_5": true
+    }
+  ],
+  "occurrence": {
+    "altitude_m": 83000,
+    "altitude_range_m": [
+      82000,
+      86000
+    ],
+    "T_lat_model_K_per_deg": -0.6666666666666645,
+    "T_lat_intercept_K": 189.99999999999983,
+    "T_at_lat60_K": 149.99999999999994,
+    "T_at_pole_K": 130.00000000000003,
+    "pressure_83km_Pa": 5.181714937751551,
+    "h2o_mixing_ratio_ppmv": 5.0,
+    "h2o_partial_pressure_Pa": 2.5908574688757757e-05,
+    "frost_point_K_5ppmv": 155.5343778132634,
+    "frost_point_K_3ppmv": 153.53298813509406,
+    "frost_point_K_10ppmv": 158.3336206358032,
+    "saturation_ratio_at_150K": 4.243063809403875,
+    "saturation_ratio_at_145K": 17.188793637440025,
+    "temperature_threshold_K": 150.0,
+    "latitude_threshold_deg": 60.0,
+    "season": "local summer only (sun 6-16 deg below horizon)",
+    "gate": "enable iff latitude>=60 and summer and T_mesopause<=150 K"
+  },
+  "white_reference": {
+    "srgb": [
+      0.7977386014018992,
+      0.7977647578223365,
+      0.7976789229109253
+    ],
+    "hex": "#cbcbcb",
+    "Lab": [
+      100.0,
+      0.0,
+      -4.440892098500626e-14
+    ],
+    "xy": [
+      0.3336551358414053,
+      0.3322664385776192
+    ]
+  }
+}
